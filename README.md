@@ -14,7 +14,7 @@ GitHub Pages публикует автономную сборку с текущ�
 
 ```bash
 npm run import -- source-html
-npm test
+npm test //нужно менять тест и переменные с колиечесвтом вопросов и тем
 ```
 
 Проверьте сгенерированные `src/data/questions.json`, `src/data/questions.js` и `assets/images/`, затем отправьте эти изменения в `main`. GitHub Actions пересоберёт сайт. Если нужно только повторно собрать сайт без изменения базы, выполните `npm run build:pages`; в `dist/` появятся `index.html` и автономная копия `ocg-trainer.html`.
