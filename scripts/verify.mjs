@@ -28,10 +28,10 @@ function test(name, fn) {
 const dataset = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'questions.json'), 'utf8'));
 
 test('Извлечены все 378 вопросов из 7 разделов без потерь', () => {
-  assert.strictEqual(dataset.totalTopics, 7);
-  assert.strictEqual(dataset.totalQuestions, 378);
-  assert.strictEqual(dataset.topics.length, 7);
-  assert.strictEqual(dataset.questions.length, 378);
+  assert.strictEqual(dataset.totalTopics, 8);
+  assert.strictEqual(dataset.totalQuestions, 452);
+  assert.strictEqual(dataset.topics.length, 8);
+  assert.strictEqual(dataset.questions.length, 452);
   for (const t of dataset.topics) {
     assert.strictEqual(t.actualCount, t.statedCount, `Несовпадение в теме ${t.title}`);
   }

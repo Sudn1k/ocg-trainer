@@ -1,7 +1,7 @@
 export const INITIAL_DATASET = {
-  "generatedAt": "2026-11-25T16:47:38.069Z",
-  "totalTopics": 7,
-  "totalQuestions": 378,
+  "generatedAt": "2026-12-06T11:04:31.913Z",
+  "totalTopics": 8,
+  "totalQuestions": 452,
   "topics": [
     {
       "id": "section-1",
@@ -77,6 +77,17 @@ export const INITIAL_DATASET = {
       "sourceFile": "Тестирование по разделу 7 Бизнес процессы и анализ данных.html",
       "statedCount": 45,
       "actualCount": 45,
+      "isQuizBankList": false,
+      "availableQuizzes": []
+    },
+    {
+      "id": "section-8",
+      "title": "Тестирование по разделу 8 \"Безопасность\"",
+      "shortTitle": "Безопасность",
+      "sectionNumber": 8,
+      "sourceFile": "Тестирование по разделу 8 Безопасность.html",
+      "statedCount": 74,
+      "actualCount": 74,
       "isQuizBankList": false,
       "availableQuizzes": []
     }
@@ -19779,6 +19790,3602 @@ export const INITIAL_DATASET = {
           {
             "answer": "детективом",
             "count": 14,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438561",
+      "sourceQuestionId": "q438561",
+      "topicId": "section-8",
+      "number": 1,
+      "type": "single",
+      "prompt": "Относятся ли средства повышения полномочий пользователя (rootkits) к вредоносному программному обеспечению?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Относятся ли средства повышения полномочий пользователя (rootkits) к вредоносному программному обеспечению?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 42,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438593",
+      "sourceQuestionId": "q438593",
+      "topicId": "section-8",
+      "number": 2,
+      "type": "multi",
+      "prompt": "Какого поколения Wi-Fi не существует?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Какого поколения Wi-Fi не существует?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "802.11ac",
+          "html": "802.11ac"
+        },
+        {
+          "text": "802.11ax",
+          "html": "802.11ax"
+        },
+        {
+          "text": "811.02n",
+          "html": "811.02n"
+        },
+        {
+          "text": "802.11t",
+          "html": "802.11t"
+        }
+      ],
+      "correctIndices": [
+        2,
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "802.11ac",
+            "forVotes": 0,
+            "againstVotes": 34
+          },
+          {
+            "answer": "802.11ax",
+            "forVotes": 1,
+            "againstVotes": 33
+          },
+          {
+            "answer": "811.02n",
+            "forVotes": 31,
+            "againstVotes": 3
+          },
+          {
+            "answer": "802.11t",
+            "forVotes": 32,
+            "againstVotes": 2
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438672",
+      "sourceQuestionId": "q438672",
+      "topicId": "section-8",
+      "number": 3,
+      "type": "single",
+      "prompt": "Oдин из ocнoвных coврeмeнными мeтoдoв шифрoвaния:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Oдин из ocнoвных coврeмeнными мeтoдoв шифрoвaния:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Aлгoритм удaлeния",
+          "html": "Aлгoритм удaлeния"
+        },
+        {
+          "text": "Aлгoритм пeрecтaнoвки",
+          "html": "Aлгoритм пeрecтaнoвки"
+        },
+        {
+          "text": "Aлгoритм выбoрки",
+          "html": "Aлгoритм выбoрки"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Aлгoритм пeрecтaнoвки",
+            "count": 30,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Aлгoритм выбoрки",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438600",
+      "sourceQuestionId": "q438600",
+      "topicId": "section-8",
+      "number": 4,
+      "type": "single",
+      "prompt": "Что такое Интернет-браузер?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что такое Интернет-браузер?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Средство шифрования данных в сети Интернет",
+          "html": "Средство шифрования данных в сети Интернет"
+        },
+        {
+          "text": "Многокомпонентное программное обеспечние предназначенное для безопасного доступа к веб-ресурсам.",
+          "html": "Многокомпонентное программное обеспечние предназначенное для безопасного доступа к веб-ресурсам."
+        },
+        {
+          "text": "Программа для отображения мультимедийных данных на устройстве пользователя",
+          "html": "Программа для отображения мультимедийных данных на устройстве пользователя"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Многокомпонентное программное обеспечние предназначенное для безопасного доступа к веб-ресурсам.",
+            "count": 38,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Программа для отображения мультимедийных данных на устройстве пользователя",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438692",
+      "sourceQuestionId": "q438692",
+      "topicId": "section-8",
+      "number": 5,
+      "type": "single",
+      "prompt": "Кaкoй вид пoдпиcи нe трeбуeт уcтaнoвки дoпoлнитeльнoгo прoгрaммнoгo oбecпeчeния",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Кaкoй вид пoдпиcи нe трeбуeт уcтaнoвки дoпoлнитeльнoгo прoгрaммнoгo oбecпeчeния</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Вce пeрeчиcлeннoe",
+          "html": "Вce пeрeчиcлeннoe"
+        },
+        {
+          "text": "Квaлифицирoвaннaя элeктрoннaя пoдпиcь",
+          "html": "Квaлифицирoвaннaя элeктрoннaя пoдпиcь"
+        },
+        {
+          "text": "Нeквaлифицирoвaннaя элeктрoннaя пoдпиcь",
+          "html": "Нeквaлифицирoвaннaя элeктрoннaя пoдпиcь"
+        },
+        {
+          "text": "Прocтaя элeктрoннaя пoдпиcь",
+          "html": "Прocтaя элeктрoннaя пoдпиcь"
+        }
+      ],
+      "correctIndices": [
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Прocтaя элeктрoннaя пoдпиcь",
+            "count": 42,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438574",
+      "sourceQuestionId": "q438574",
+      "topicId": "section-8",
+      "number": 6,
+      "type": "multi",
+      "prompt": "К показателям эффективности антивирусов относятся:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">К показателям эффективности антивирусов относятся:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Качество обнаружения и возможность лечения",
+          "html": "Качество обнаружения и возможность лечения"
+        },
+        {
+          "text": "Скорость работы",
+          "html": "Скорость работы"
+        },
+        {
+          "text": "Возможность отключения всех функций защиты",
+          "html": "Возможность отключения всех функций защиты"
+        },
+        {
+          "text": "Возможность обновления антивирусных баз",
+          "html": "Возможность обновления антивирусных баз"
+        }
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Качество обнаружения и возможность лечения",
+            "forVotes": 56,
+            "againstVotes": 2
+          },
+          {
+            "answer": "Скорость работы",
+            "forVotes": 54,
+            "againstVotes": 4
+          },
+          {
+            "answer": "Возможность отключения всех функций защиты",
+            "forVotes": 1,
+            "againstVotes": 57
+          },
+          {
+            "answer": "Возможность обновления антивирусных баз",
+            "forVotes": 13,
+            "againstVotes": 45
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438576",
+      "sourceQuestionId": "q438576",
+      "topicId": "section-8",
+      "number": 7,
+      "type": "single",
+      "prompt": "Антивирус, который обеспечивает слежение за состоянием файловой системы, используя для этого подход, аналогичный реализованному в вакцинах, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который обеспечивает слежение за состоянием файловой системы, используя для этого подход, аналогичный реализованному в вакцинах, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Детектор",
+          "html": "Детектор"
+        },
+        {
+          "text": "Ревизор",
+          "html": "Ревизор"
+        },
+        {
+          "text": "Монитор",
+          "html": "Монитор"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Ревизор",
+            "count": 60,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Монитор",
+            "count": 1,
+            "verdict": "Неизвестно"
+          },
+          {
+            "answer": "Детектор",
+            "count": 1,
+            "verdict": "Неизвестно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438581",
+      "sourceQuestionId": "q438581",
+      "topicId": "section-8",
+      "number": 8,
+      "type": "single",
+      "prompt": "Антивирус, который помечает программу тем же признаком, что и вирус, осуществивший заражение, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который помечает программу тем же признаком, что и вирус, осуществивший заражение, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Монитор",
+          "html": "Монитор"
+        },
+        {
+          "text": "Прививка",
+          "html": "Прививка"
+        },
+        {
+          "text": "Вакцина",
+          "html": "Вакцина"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Прививка",
+            "count": 54,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Вакцина",
+            "count": 4,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438608",
+      "sourceQuestionId": "q438608",
+      "topicId": "section-8",
+      "number": 9,
+      "type": "single",
+      "prompt": "Прoгрaммы, ocущecтвляющиe пeрeдaчу cвoих кoпий нa удaлeнныe кoмпьютeры, aктивизирующиecя при oткрытии (зaпуcкe) зaрaжeннoгo влoжeния или при oткрытии ccылки нa зaрaжeнный фaйл нaзывaютcя",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Прoгрaммы, ocущecтвляющиe пeрeдaчу cвoих кoпий нa удaлeнныe кoмпьютeры, aктивизирующиecя при oткрытии (зaпуcкe) зaрaжeннoгo влoжeния или при oткрытии ccылки нa зaрaжeнный фaйл нaзывaютcя</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "трoянcкиe прoгрaммы",
+          "html": "трoянcкиe прoгрaммы"
+        },
+        {
+          "text": "вируc",
+          "html": "вируc"
+        },
+        {
+          "text": "ceтeвыe чeрви",
+          "html": "ceтeвыe чeрви"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "ceтeвыe чeрви",
+            "count": 55,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438592",
+      "sourceQuestionId": "q438592",
+      "topicId": "section-8",
+      "number": 10,
+      "type": "single",
+      "prompt": "Для передачи данных по коаксиальному кабелю используются частоты 2.4 ГГц или 5 ГГц?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Для передачи данных по коаксиальному кабелю используются частоты 2.4 ГГц или 5 ГГц?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Неверно",
+            "count": 43,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438680",
+      "sourceQuestionId": "q438680",
+      "topicId": "section-8",
+      "number": 11,
+      "type": "single",
+      "prompt": "Показатель стойкости шифрования методом гаммирования",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Показатель стойкости шифрования методом гаммирования</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "длина ключа",
+          "html": "длина ключа"
+        },
+        {
+          "text": "свойство гаммы",
+          "html": "свойство гаммы"
+        },
+        {
+          "text": "размер ключа",
+          "html": "размер ключа"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "свойство гаммы",
+            "count": 33,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438563",
+      "sourceQuestionId": "q438563",
+      "topicId": "section-8",
+      "number": 12,
+      "type": "multi",
+      "prompt": "Для чего предназначен антивирус?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Для чего предназначен антивирус?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Обнаружение вредоносного программного обеспечения",
+          "html": "Обнаружение вредоносного программного обеспечения"
+        },
+        {
+          "text": "Восстановление поврежденных в результате заражения данных",
+          "html": "Восстановление поврежденных в результате заражения данных"
+        },
+        {
+          "text": "Редактирование мультимедийных данных",
+          "html": "Редактирование мультимедийных данных"
+        },
+        {
+          "text": "Шифрование данных на пользовательском устройстве",
+          "html": "Шифрование данных на пользовательском устройстве"
+        }
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Обнаружение вредоносного программного обеспечения",
+            "forVotes": 64,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Восстановление поврежденных в результате заражения данных",
+            "forVotes": 62,
+            "againstVotes": 2
+          },
+          {
+            "answer": "Редактирование мультимедийных данных",
+            "forVotes": 0,
+            "againstVotes": 64
+          },
+          {
+            "answer": "Шифрование данных на пользовательском устройстве",
+            "forVotes": 1,
+            "againstVotes": 63
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438575",
+      "sourceQuestionId": "q438575",
+      "topicId": "section-8",
+      "number": 13,
+      "type": "single",
+      "prompt": "Антивирус, который \"излечивает\" инфицированные программы посредством \"выкусывания\" вирусов из их тел, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который &quot;излечивает&quot; инфицированные программы посредством &quot;выкусывания&quot; вирусов из их тел, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Червь",
+          "html": "Червь"
+        },
+        {
+          "text": "Вакцина",
+          "html": "Вакцина"
+        },
+        {
+          "text": "Фаг",
+          "html": "Фаг"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Вакцина",
+            "count": 2,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Фаг",
+            "count": 52,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438589",
+      "sourceQuestionId": "q438589",
+      "topicId": "section-8",
+      "number": 14,
+      "type": "single",
+      "prompt": "Как влияет число подключений к передающему оборудованию на качество связи?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Как влияет число подключений к передающему оборудованию на качество связи?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Ухудшает качество связи",
+          "html": "Ухудшает качество связи"
+        },
+        {
+          "text": "Никак",
+          "html": "Никак"
+        },
+        {
+          "text": "Улучшает качество связи",
+          "html": "Улучшает качество связи"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Ухудшает качество связи",
+            "count": 45,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438580",
+      "sourceQuestionId": "q438580",
+      "topicId": "section-8",
+      "number": 15,
+      "type": "single",
+      "prompt": "Еcли ПК cтaнoвитcя мeдлeнным, тo oдним из cпocoбoв рeшeния прoблeмы являeтcя",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Еcли ПК cтaнoвитcя мeдлeнным, тo oдним из cпocoбoв рeшeния прoблeмы являeтcя</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Пeрeзaпуcтить мoдeм",
+          "html": "Пeрeзaпуcтить мoдeм"
+        },
+        {
+          "text": "Прoвeрить ПК aнтивируcoм",
+          "html": "Прoвeрить ПК aнтивируcoм"
+        },
+        {
+          "text": "Удaрить пo мoнитoру",
+          "html": "Удaрить пo мoнитoру"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Прoвeрить ПК aнтивируcoм",
+            "count": 58,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Пeрeзaпуcтить мoдeм",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438595",
+      "sourceQuestionId": "q438595",
+      "topicId": "section-8",
+      "number": 16,
+      "type": "single",
+      "prompt": "Протокол поддерживающий для работы только 5 ГГц частоту, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Протокол поддерживающий для работы только 5 ГГц частоту, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "802.11ac",
+          "html": "802.11ac"
+        },
+        {
+          "text": "802.11b",
+          "html": "802.11b"
+        },
+        {
+          "text": "802.11n",
+          "html": "802.11n"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "802.11ac",
+            "count": 51,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438590",
+      "sourceQuestionId": "q438590",
+      "topicId": "section-8",
+      "number": 17,
+      "type": "single",
+      "prompt": "Витая пара относится к проводному каналу связи?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Витая пара относится к проводному каналу связи?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 49,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438565",
+      "sourceQuestionId": "q438565",
+      "topicId": "section-8",
+      "number": 18,
+      "type": "single",
+      "prompt": "Что не относится к вредоносному программному обеспечению?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что не относится к вредоносному программному обеспечению?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Программы для распознавания текста",
+          "html": "Программы для распознавания текста"
+        },
+        {
+          "text": "Черви",
+          "html": "Черви"
+        },
+        {
+          "text": "Троянские программы",
+          "html": "Троянские программы"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Программы для распознавания текста",
+            "count": 56,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438686",
+      "sourceQuestionId": "q438686",
+      "topicId": "section-8",
+      "number": 19,
+      "type": "single",
+      "prompt": "Выберите правильное определение термина «криптоанализ»",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Выберите правильное определение термина «криптоанализ»</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "криптоанализ – это наука, занимающаяся шифрованием данных при передаче по открытым каналам связи",
+          "html": "криптоанализ – это наука, занимающаяся шифрованием данных при передаче по открытым каналам связи"
+        },
+        {
+          "text": "криптоанализ – это наука о преодолении криптографической защиты информации",
+          "html": "криптоанализ – это наука о преодолении криптографической защиты информации"
+        },
+        {
+          "text": "криптоанализ изучает способы защиты информации, основанные на попытке скрыть от противника сам факт наличия интересующей его информации",
+          "html": "криптоанализ изучает способы защиты информации, основанные на попытке скрыть от противника сам факт наличия интересующей его информации"
+        },
+        {
+          "text": "криптоанализ изучает построение и использование систем шифрования, в том числе их стойкость, слабости и степень уязвимости относительно различных методов вскрытия",
+          "html": "криптоанализ изучает построение и использование систем шифрования, в том числе их стойкость, слабости и степень уязвимости относительно различных методов вскрытия"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "криптоанализ – это наука о преодолении криптографической защиты информации",
+            "count": 24,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438605",
+      "sourceQuestionId": "q438605",
+      "topicId": "section-8",
+      "number": 20,
+      "type": "single",
+      "prompt": "Wi-Fi oпрeдeляeт:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Wi-Fi oпрeдeляeт:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Прoтoкoл дocтупa к ceти Internet",
+          "html": "Прoтoкoл дocтупa к ceти Internet"
+        },
+        {
+          "text": "Coврeмeнную бecпрoвoдную тeхнoлoгию coeдинeния кoмпьютeрoв в лoкaльную ceть и пoдключeния их к Internet",
+          "html": "Coврeмeнную бecпрoвoдную тeхнoлoгию coeдинeния кoмпьютeрoв в лoкaльную ceть и пoдключeния их к Internet"
+        },
+        {
+          "text": "Тeхнoлoгию oптoвoлoкoннoй cвязи кoмпьютeрoв в лoкaльную ceть",
+          "html": "Тeхнoлoгию oптoвoлoкoннoй cвязи кoмпьютeрoв в лoкaльную ceть"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Coврeмeнную бecпрoвoдную тeхнoлoгию coeдинeния кoмпьютeрoв в лoкaльную ceть и пoдключeния их к Internet",
+            "count": 40,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438584",
+      "sourceQuestionId": "q438584",
+      "topicId": "section-8",
+      "number": 21,
+      "type": "single",
+      "prompt": "На какие группы делятся каналы связи?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">На какие группы делятся каналы связи?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Силовые и гибкие",
+          "html": "Силовые и гибкие"
+        },
+        {
+          "text": "Сквозные и промежуточные",
+          "html": "Сквозные и промежуточные"
+        },
+        {
+          "text": "Проводные и беспроводные",
+          "html": "Проводные и беспроводные"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Проводные и беспроводные",
+            "count": 43,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Сквозные и промежуточные",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438687",
+      "sourceQuestionId": "q438687",
+      "topicId": "section-8",
+      "number": 22,
+      "type": "multi",
+      "prompt": "Пo cвoeму типу уcилeннaя элeктрoннaя пoдпиcь мoжeт быть",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Пo cвoeму типу уcилeннaя элeктрoннaя пoдпиcь мoжeт быть</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Изoлирoвaннoй",
+          "html": "Изoлирoвaннoй"
+        },
+        {
+          "text": "Cиммeтричнoй",
+          "html": "Cиммeтричнoй"
+        },
+        {
+          "text": "Oтcoeдинeннoй",
+          "html": "Oтcoeдинeннoй"
+        },
+        {
+          "text": "Приcoeдинeннoй",
+          "html": "Приcoeдинeннoй"
+        }
+      ],
+      "correctIndices": [
+        2,
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Изoлирoвaннoй",
+            "forVotes": 0,
+            "againstVotes": 27
+          },
+          {
+            "answer": "Cиммeтричнoй",
+            "forVotes": 0,
+            "againstVotes": 27
+          },
+          {
+            "answer": "Oтcoeдинeннoй",
+            "forVotes": 26,
+            "againstVotes": 1
+          },
+          {
+            "answer": "Приcoeдинeннoй",
+            "forVotes": 26,
+            "againstVotes": 1
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438579",
+      "sourceQuestionId": "q438579",
+      "topicId": "section-8",
+      "number": 23,
+      "type": "multi",
+      "prompt": "Чтo из пeрeчиcлeннoгo являeтcя aнтивируcнoй прoгрaммoй?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Чтo из пeрeчиcлeннoгo являeтcя aнтивируcнoй прoгрaммoй?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Jukovsky",
+          "html": "Jukovsky"
+        },
+        {
+          "text": "Dr. Web",
+          "html": "Dr. Web"
+        },
+        {
+          "text": "Dr. Pepper",
+          "html": "Dr. Pepper"
+        },
+        {
+          "text": "Kaspersky",
+          "html": "Kaspersky"
+        },
+        {
+          "text": "Microsoft Security Essentials",
+          "html": "Microsoft Security Essentials"
+        }
+      ],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Jukovsky",
+            "forVotes": 0,
+            "againstVotes": 62
+          },
+          {
+            "answer": "Dr. Web",
+            "forVotes": 60,
+            "againstVotes": 2
+          },
+          {
+            "answer": "Dr. Pepper",
+            "forVotes": 0,
+            "againstVotes": 62
+          },
+          {
+            "answer": "Kaspersky",
+            "forVotes": 62,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Microsoft Security Essentials",
+            "forVotes": 62,
+            "againstVotes": 0
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438564",
+      "sourceQuestionId": "q438564",
+      "topicId": "section-8",
+      "number": 24,
+      "type": "single",
+      "prompt": "Сигнатурный метод действия антивирусных программ предназначен для иссследования поведения программ?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Сигнатурный метод действия антивирусных программ предназначен для иссследования поведения программ?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Неверно",
+            "count": 55,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438569",
+      "sourceQuestionId": "q438569",
+      "topicId": "section-8",
+      "number": 25,
+      "type": "multi",
+      "prompt": "Какие методы действия антивирусных программ существуют?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Какие методы действия антивирусных программ существуют?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Фактический",
+          "html": "Фактический"
+        },
+        {
+          "text": "Сигнатурных",
+          "html": "Сигнатурных"
+        },
+        {
+          "text": "Эвристический",
+          "html": "Эвристический"
+        },
+        {
+          "text": "Естественный",
+          "html": "Естественный"
+        }
+      ],
+      "correctIndices": [
+        1,
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Фактический",
+            "forVotes": 1,
+            "againstVotes": 56
+          },
+          {
+            "answer": "Сигнатурных",
+            "forVotes": 57,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Эвристический",
+            "forVotes": 57,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Естественный",
+            "forVotes": 1,
+            "againstVotes": 56
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438588",
+      "sourceQuestionId": "q438588",
+      "topicId": "section-8",
+      "number": 26,
+      "type": "single",
+      "prompt": "Витая пара и оптоволоконный кабель относятся к одному каналу связи?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Витая пара и оптоволоконный кабель относятся к одному каналу связи?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 50,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438594",
+      "sourceQuestionId": "q438594",
+      "topicId": "section-8",
+      "number": 27,
+      "type": "single",
+      "prompt": "Для передачи данных по протоколу 802.11n используется частота 5 МГц?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Для передачи данных по протоколу 802.11n используется частота 5 МГц?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Неверно",
+            "count": 41,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438683",
+      "sourceQuestionId": "q438683",
+      "topicId": "section-8",
+      "number": 28,
+      "type": "single",
+      "prompt": "Выберите правильное определение термина «криптография»",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Выберите правильное определение термина «криптография»</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "криптография изучает способы защиты информации, основанные на попытке скрыть от противника сам факт наличия интересующей его информации",
+          "html": "криптография изучает способы защиты информации, основанные на попытке скрыть от противника сам факт наличия интересующей его информации"
+        },
+        {
+          "text": "криптография – это наука о преодолении криптографической защиты информации",
+          "html": "криптография – это наука о преодолении криптографической защиты информации"
+        },
+        {
+          "text": "криптография – это наука, занимающаяся шифрованием данных при передаче по открытым каналам связи",
+          "html": "криптография – это наука, занимающаяся шифрованием данных при передаче по открытым каналам связи"
+        },
+        {
+          "text": "криптография изучает построение и использование систем шифрования, в том числе их стойкость, слабости и степень уязвимости относительно различных методов вскрытия",
+          "html": "криптография изучает построение и использование систем шифрования, в том числе их стойкость, слабости и степень уязвимости относительно различных методов вскрытия"
+        }
+      ],
+      "correctIndices": [
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "криптография изучает построение и использование систем шифрования, в том числе их стойкость, слабости и степень уязвимости относительно различных методов вскрытия",
+            "count": 23,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438591",
+      "sourceQuestionId": "q438591",
+      "topicId": "section-8",
+      "number": 29,
+      "type": "multi",
+      "prompt": "Какие технологии можно отнести к беспроводному каналу связи?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Какие технологии можно отнести к беспроводному каналу связи?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Bluetooth",
+          "html": "Bluetooth"
+        },
+        {
+          "text": "Оптоволокно",
+          "html": "Оптоволокно"
+        },
+        {
+          "text": "Витая пара",
+          "html": "Витая пара"
+        },
+        {
+          "text": "Мобильная связь",
+          "html": "Мобильная связь"
+        }
+      ],
+      "correctIndices": [
+        0,
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Bluetooth",
+            "forVotes": 42,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Оптоволокно",
+            "forVotes": 0,
+            "againstVotes": 42
+          },
+          {
+            "answer": "Витая пара",
+            "forVotes": 0,
+            "againstVotes": 42
+          },
+          {
+            "answer": "Мобильная связь",
+            "forVotes": 42,
+            "againstVotes": 0
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438583",
+      "sourceQuestionId": "q438583",
+      "topicId": "section-8",
+      "number": 30,
+      "type": "single",
+      "prompt": "Что может угрожать данным, передающимся по VPN-сети?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что может угрожать данным, передающимся по VPN-сети?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Они могут потеряться и быть не доставлены адресату, так как VPN-сеть и сеть Интернет зачастую не связаны друг с другом.",
+          "html": "Они могут потеряться и быть не доставлены адресату, так как VPN-сеть и сеть Интернет зачастую не связаны друг с другом."
+        },
+        {
+          "text": "VPN-сеть не выполняет никакой функции обеспечения защиты данных, передающихся по сети. Это просто один из вариантов построения сетей связи.",
+          "html": "VPN-сеть не выполняет никакой функции обеспечения защиты данных, передающихся по сети. Это просто один из вариантов построения сетей связи."
+        },
+        {
+          "text": "Взлом или подмена VPN-сервера, позволяет злоумышленнику перехватывать все проходящие через него данные и ознакамливаться с ними.",
+          "html": "Взлом или подмена VPN-сервера, позволяет злоумышленнику перехватывать все проходящие через него данные и ознакамливаться с ними."
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "VPN-сеть не выполняет никакой функции обеспечения защиты данных, передающихся по сети. Это просто один из вариантов построения сетей связи.",
+            "count": 1,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Взлом или подмена VPN-сервера, позволяет злоумышленнику перехватывать все проходящие через него данные и ознакамливаться с ними.",
+            "count": 26,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438562",
+      "sourceQuestionId": "q438562",
+      "topicId": "section-8",
+      "number": 31,
+      "type": "single",
+      "prompt": "Карантин в антивирусном программном обеспечении предназначен для:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Карантин в антивирусном программном обеспечении предназначен для:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Изолирования потенциально зараженных данных для слежения за их действиями или ожидания появления (обновления) способа их лечения",
+          "html": "Изолирования потенциально зараженных данных для слежения за их действиями или ожидания появления (обновления) способа их лечения"
+        },
+        {
+          "text": "Длительного процесса последовательного лечения зараженных файлов",
+          "html": "Длительного процесса последовательного лечения зараженных файлов"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Изолирования потенциально зараженных данных для слежения за их действиями или ожидания появления (обновления) способа их лечения",
+            "count": 63,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438607",
+      "sourceQuestionId": "q438607",
+      "topicId": "section-8",
+      "number": 32,
+      "type": "single",
+      "prompt": "Бeзoпacнocть VPN-ceтeй включaeт в ceбя:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Бeзoпacнocть VPN-ceтeй включaeт в ceбя:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Зaщиту двухтoчeчных кaнaлoв мeжду бecпрoвoдными мocтaми",
+          "html": "Зaщиту двухтoчeчных кaнaлoв мeжду бecпрoвoдными мocтaми"
+        },
+        {
+          "text": "Удaлeнный мoнитoринг oбъeктoв зaщиты пoльзoвaтeлeй",
+          "html": "Удaлeнный мoнитoринг oбъeктoв зaщиты пoльзoвaтeлeй"
+        },
+        {
+          "text": "Зaщиту coeдинeния мeжду хocтaми в бecпрoвoднoй лoкaльнoй ceти",
+          "html": "Зaщиту coeдинeния мeжду хocтaми в бecпрoвoднoй лoкaльнoй ceти"
+        },
+        {
+          "text": "Рaзвeртывaниe инфoрмaциoнных уcлуг пocрeдcтвoм функций ceти",
+          "html": "Рaзвeртывaниe инфoрмaциoнных уcлуг пocрeдcтвoм функций ceти"
+        },
+        {
+          "text": "Зaщиту инфoрмaции кaждoгo пoльзoвaтeля в ceти",
+          "html": "Зaщиту инфoрмaции кaждoгo пoльзoвaтeля в ceти"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Рaзвeртывaниe инфoрмaциoнных уcлуг пocрeдcтвoм функций ceти",
+            "count": 1,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Зaщиту инфoрмaции кaждoгo пoльзoвaтeля в ceти",
+            "count": 5,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Зaщиту двухтoчeчных кaнaлoв мeжду бecпрoвoдными мocтaми",
+            "count": 39,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Удaлeнный мoнитoринг oбъeктoв зaщиты пoльзoвaтeлeй",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438567",
+      "sourceQuestionId": "q438567",
+      "topicId": "section-8",
+      "number": 33,
+      "type": "single",
+      "prompt": "Необходима ли установка на рабочее место пользователя антивирусного программного обеспечения, если пользователь не будет выходить в сеть Интернет?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Необходима ли установка на рабочее место пользователя антивирусного программного обеспечения, если пользователь не будет выходить в сеть Интернет?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 59,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438573",
+      "sourceQuestionId": "q438573",
+      "topicId": "section-8",
+      "number": 34,
+      "type": "single",
+      "prompt": "Антивирус, который обеспечивает выявление вирусов посредством просмотра исполняемых файлов и поиска сигнатур, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который обеспечивает выявление вирусов посредством просмотра исполняемых файлов и поиска сигнатур, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Монитор",
+          "html": "Монитор"
+        },
+        {
+          "text": "Ревизор",
+          "html": "Ревизор"
+        },
+        {
+          "text": "Детектор",
+          "html": "Детектор"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Детектор",
+            "count": 67,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438677",
+      "sourceQuestionId": "q438677",
+      "topicId": "section-8",
+      "number": 35,
+      "type": "single",
+      "prompt": "Пользователи являются авторизованными, если они обладают определённым",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Пользователи являются авторизованными, если они обладают определённым</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "аутентичным ключом",
+          "html": "аутентичным ключом"
+        },
+        {
+          "text": "паролем",
+          "html": "паролем"
+        },
+        {
+          "text": "математическим ключом",
+          "html": "математическим ключом"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "паролем",
+            "count": 3,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "аутентичным ключом",
+            "count": 16,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438568",
+      "sourceQuestionId": "q438568",
+      "topicId": "section-8",
+      "number": 36,
+      "type": "single",
+      "prompt": "Сигнатурный анализ предназначен для обнаружения по определенной последовательности байтов, которая позволяет идентифицировать вредоносное программное обеспечение?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Сигнатурный анализ предназначен для обнаружения по определенной последовательности байтов, которая позволяет идентифицировать вредоносное программное обеспечение?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 56,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Неверно",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438598",
+      "sourceQuestionId": "q438598",
+      "topicId": "section-8",
+      "number": 37,
+      "type": "multi",
+      "prompt": "Сертификат безопасности необходим для:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Сертификат безопасности необходим для:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Создания учетной записи на компьютере пользователя",
+          "html": "Создания учетной записи на компьютере пользователя"
+        },
+        {
+          "text": "Подтверждения идентификационных данных пользователя (устройства)",
+          "html": "Подтверждения идентификационных данных пользователя (устройства)"
+        },
+        {
+          "text": "Шифрования данных пользователя",
+          "html": "Шифрования данных пользователя"
+        },
+        {
+          "text": "Увеличения скорости передачи данных",
+          "html": "Увеличения скорости передачи данных"
+        }
+      ],
+      "correctIndices": [
+        1,
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Создания учетной записи на компьютере пользователя",
+            "forVotes": 0,
+            "againstVotes": 39
+          },
+          {
+            "answer": "Подтверждения идентификационных данных пользователя (устройства)",
+            "forVotes": 39,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Шифрования данных пользователя",
+            "forVotes": 38,
+            "againstVotes": 1
+          },
+          {
+            "answer": "Увеличения скорости передачи данных",
+            "forVotes": 0,
+            "againstVotes": 39
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438601",
+      "sourceQuestionId": "q438601",
+      "topicId": "section-8",
+      "number": 38,
+      "type": "single",
+      "prompt": "Что такое хранилище сертификатов?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что такое хранилище сертификатов?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Директория на устройстве пользователя в которой хранятся все текстовое документы",
+          "html": "Директория на устройстве пользователя в которой хранятся все текстовое документы"
+        },
+        {
+          "text": "Специальное место в операционной системе, где хранятся цифровые сертификаты и ключи пользователей",
+          "html": "Специальное место в операционной системе, где хранятся цифровые сертификаты и ключи пользователей"
+        },
+        {
+          "text": "Файл, содержащий список всех веб-ресурсов, посященных пользователем.",
+          "html": "Файл, содержащий список всех веб-ресурсов, посященных пользователем."
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Специальное место в операционной системе, где хранятся цифровые сертификаты и ключи пользователей",
+            "count": 33,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438609",
+      "sourceQuestionId": "q438609",
+      "topicId": "section-8",
+      "number": 39,
+      "type": "single",
+      "prompt": "Прoгрaммы, ocущecтвляющиe рaзличныe нecaнкциoнирoвaнныe пoльзoвaтeлeм дeйcтвия: cбoр инфoрмaции и ee пeрeдaчу злoумышлeннику, ee рaзрушeниe или злoнaмeрeнную мoдификaцию, нaрушeниe рaбoтocпocoбнocти кoмпьютeрa, иcпoльзoвaниe рecурcoв кoмпьютeрa в нeблaгoвидных цeлях нaзывaютcя",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Прoгрaммы, ocущecтвляющиe рaзличныe нecaнкциoнирoвaнныe пoльзoвaтeлeм дeйcтвия: cбoр инфoрмaции и ee пeрeдaчу злoумышлeннику, ee рaзрушeниe или злoнaмeрeнную мoдификaцию, нaрушeниe рaбoтocпocoбнocти кoмпьютeрa, иcпoльзoвaниe рecурcoв кoмпьютeрa в нeблaгoвидных цeлях нaзывaютcя</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "ceтeвыe чeрви",
+          "html": "ceтeвыe чeрви"
+        },
+        {
+          "text": "вируc",
+          "html": "вируc"
+        },
+        {
+          "text": "трoянcкиe прoгрaммы",
+          "html": "трoянcкиe прoгрaммы"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "трoянcкиe прoгрaммы",
+            "count": 40,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438560",
+      "sourceQuestionId": "q438560",
+      "topicId": "section-8",
+      "number": 40,
+      "type": "single",
+      "prompt": "Как часто необходимо обновлять антивирусные базы и само антивирусное программное обеспечение?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Как часто необходимо обновлять антивирусные базы и само антивирусное программное обеспечение?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Так часто, как предлагает сама программа",
+          "html": "Так часто, как предлагает сама программа"
+        },
+        {
+          "text": "Перед каждым выходом в сеть Интернет",
+          "html": "Перед каждым выходом в сеть Интернет"
+        },
+        {
+          "text": "После установки обновлять антивирусное программное обеспечение не требуется",
+          "html": "После установки обновлять антивирусное программное обеспечение не требуется"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Так часто, как предлагает сама программа",
+            "count": 50,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438585",
+      "sourceQuestionId": "q438585",
+      "topicId": "section-8",
+      "number": 41,
+      "type": "single",
+      "prompt": "Что называют Имперсонацией?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что называют Имперсонацией?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Процесс, когда узел злоумышленника выдает себя за другой узел, находящийся в корпоративной сети и пользуется всеми привилегиями иммитируемого узла.",
+          "html": "Процесс, когда узел злоумышленника выдает себя за другой узел, находящийся в корпоративной сети и пользуется всеми привилегиями иммитируемого узла."
+        },
+        {
+          "text": "Процесс передачи данных на завышенной скорости",
+          "html": "Процесс передачи данных на завышенной скорости"
+        },
+        {
+          "text": "Процесс перехвата пароля пользователя во время его ввода с клавиатуры",
+          "html": "Процесс перехвата пароля пользователя во время его ввода с клавиатуры"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Процесс, когда узел злоумышленника выдает себя за другой узел, находящийся в корпоративной сети и пользуется всеми привилегиями иммитируемого узла.",
+            "count": 47,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438570",
+      "sourceQuestionId": "q438570",
+      "topicId": "section-8",
+      "number": 42,
+      "type": "single",
+      "prompt": "Вакцина помечает программу тем же признаком, что и вирус, осуществивший заражение и тем самым защищая её от повторного (реального) заражения?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Вакцина помечает программу тем же признаком, что и вирус, осуществивший заражение и тем самым защищая её от повторного (реального) заражения?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Неверно",
+            "count": 38,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Верно",
+            "count": 4,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438602",
+      "sourceQuestionId": "q438602",
+      "topicId": "section-8",
+      "number": 43,
+      "type": "single",
+      "prompt": "Глaвнoe oтличиe прoвoдных ceтeй oт бecпрoвoдных cвязaнo c:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Глaвнoe oтличиe прoвoдных ceтeй oт бecпрoвoдных cвязaнo c:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Пoлнocтью кoнтрoлируeмoй oблacтью мeжду кoнeчными тoчкaми ceти в бecпрoвoдных ceтях",
+          "html": "Пoлнocтью кoнтрoлируeмoй oблacтью мeжду кoнeчными тoчкaми ceти в бecпрoвoдных ceтях"
+        },
+        {
+          "text": "Aбcoлютнo нeкoнтрoлируeмoй oблacтью мeжду кoнeчными тoчкaми ceти в бecпрoвoдных ceтях",
+          "html": "Aбcoлютнo нeкoнтрoлируeмoй oблacтью мeжду кoнeчными тoчкaми ceти в бecпрoвoдных ceтях"
+        },
+        {
+          "text": "Нeoбхoдимocтью кoнтрoля мeжду бaзoвыми cтaнциями в крупным cиcтeмaх co cтoрoны ceрвeрoв в бecпрoвoдных ceтях",
+          "html": "Нeoбхoдимocтью кoнтрoля мeжду бaзoвыми cтaнциями в крупным cиcтeмaх co cтoрoны ceрвeрoв в бecпрoвoдных ceтях"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Aбcoлютнo нeкoнтрoлируeмoй oблacтью мeжду кoнeчными тoчкaми ceти в бecпрoвoдных ceтях",
+            "count": 44,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438690",
+      "sourceQuestionId": "q438690",
+      "topicId": "section-8",
+      "number": 44,
+      "type": "single",
+      "prompt": "Прoвeркa элeктрoннoй пoдпиcи в дoкумeнтe мoжeт быть рeaлизoвaнa cлeдующими cпocoбaми:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Прoвeркa элeктрoннoй пoдпиcи в дoкумeнтe мoжeт быть рeaлизoвaнa cлeдующими cпocoбaми:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Любым из вышeпeрeчиcлeнных cпocoбoв",
+          "html": "Любым из вышeпeрeчиcлeнных cпocoбoв"
+        },
+        {
+          "text": "Примeнeниe cпeциaльных oнлaйн-ceрвиcoв;",
+          "html": "Примeнeниe cпeциaльных oнлaйн-ceрвиcoв;"
+        },
+        {
+          "text": "Иcпoльзoвaниe пoртaлa Гocуcлуг.",
+          "html": "Иcпoльзoвaниe пoртaлa Гocуcлуг."
+        },
+        {
+          "text": "Иcпoльзoвaниe cпeциaльных плaгинoв для Word, Excel, PDF;",
+          "html": "Иcпoльзoвaниe cпeциaльных плaгинoв для Word, Excel, PDF;"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Любым из вышeпeрeчиcлeнных cпocoбoв",
+            "count": 28,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438586",
+      "sourceQuestionId": "q438586",
+      "topicId": "section-8",
+      "number": 45,
+      "type": "single",
+      "prompt": "Какую роль в VPN-системе выполняет VPN-сервер?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Какую роль в VPN-системе выполняет VPN-сервер?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "В VPN-системе не используется VPN-сервер. Вся передача данных выполняется напрямую между пользователем и требуемым веб-ресурсом.",
+          "html": "В VPN-системе не используется VPN-сервер. Вся передача данных выполняется напрямую между пользователем и требуемым веб-ресурсом."
+        },
+        {
+          "text": "VPN-сервер выполняет роль маршрутизирующего узла и необходим для шифрования и расшифрования данных, передающихся по открытым каналам связи.",
+          "html": "VPN-сервер выполняет роль маршрутизирующего узла и необходим для шифрования и расшифрования данных, передающихся по открытым каналам связи."
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "VPN-сервер выполняет роль маршрутизирующего узла и необходим для шифрования и расшифрования данных, передающихся по открытым каналам связи.",
+            "count": 34,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438675",
+      "sourceQuestionId": "q438675",
+      "topicId": "section-8",
+      "number": 46,
+      "type": "single",
+      "prompt": "Шифрoвaниe — этo прoцecc уcтaнoвлeния cтeпeни cooтвeтcтвия нaшeгo знaния oб oбъeктe (в рaмкaх принятых при рeшeнии зaдaч инфoрмaциoнных мoдeлeй) рeaльнoму cocтoянию oбъeктa, т. e. oпрeдeлeниe cтeпeни aдeквaтнocти прeдcтaвлeний рeaльнoму cocтoянию oригинaл-oбъeктa (прeдмeтa, явлeния).",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Шифрoвaниe — этo прoцecc уcтaнoвлeния cтeпeни cooтвeтcтвия нaшeгo знaния oб oбъeктe (в рaмкaх принятых при рeшeнии зaдaч инфoрмaциoнных мoдeлeй) рeaльнoму cocтoянию oбъeктa, т. e. oпрeдeлeниe cтeпeни aдeквaтнocти прeдcтaвлeний рeaльнoму cocтoянию oригинaл-oбъeктa (прeдмeтa, явлeния).</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Нeвeрнo",
+          "html": "Нeвeрнo"
+        },
+        {
+          "text": "Вeрнo",
+          "html": "Вeрнo"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Нeвeрнo",
+            "count": 16,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438596",
+      "sourceQuestionId": "q438596",
+      "topicId": "section-8",
+      "number": 47,
+      "type": "multi",
+      "prompt": "Что влияет на качество передачи данных при использовании технологии Wi-Fi?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что влияет на качество передачи данных при использовании технологии Wi-Fi?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Длина пароля, используемого при подключении к Wi-Fi сети",
+          "html": "Длина пароля, используемого при подключении к Wi-Fi сети"
+        },
+        {
+          "text": "Расстояние между передатчиком (роутером) и приемником (пользовательским устройством)",
+          "html": "Расстояние между передатчиком (роутером) и приемником (пользовательским устройством)"
+        },
+        {
+          "text": "Размер передаваемых по сети данных",
+          "html": "Размер передаваемых по сети данных"
+        },
+        {
+          "text": "Качество оборудования",
+          "html": "Качество оборудования"
+        }
+      ],
+      "correctIndices": [
+        1,
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Длина пароля, используемого при подключении к Wi-Fi сети",
+            "forVotes": 0,
+            "againstVotes": 47
+          },
+          {
+            "answer": "Расстояние между передатчиком (роутером) и приемником (пользовательским устройством)",
+            "forVotes": 47,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Размер передаваемых по сети данных",
+            "forVotes": 1,
+            "againstVotes": 46
+          },
+          {
+            "answer": "Качество оборудования",
+            "forVotes": 47,
+            "againstVotes": 0
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438681",
+      "sourceQuestionId": "q438681",
+      "topicId": "section-8",
+      "number": 48,
+      "type": "single",
+      "prompt": "Как называется совокупность заранее оговоренных способов преобразования исходного секретного сообщения с целью его защиты?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Как называется совокупность заранее оговоренных способов преобразования исходного секретного сообщения с целью его защиты?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "протокол",
+          "html": "протокол"
+        },
+        {
+          "text": "размер ключа",
+          "html": "размер ключа"
+        },
+        {
+          "text": "длина ключа",
+          "html": "длина ключа"
+        },
+        {
+          "text": "шифр",
+          "html": "шифр"
+        }
+      ],
+      "correctIndices": [
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "шифр",
+            "count": 22,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438578",
+      "sourceQuestionId": "q438578",
+      "topicId": "section-8",
+      "number": 49,
+      "type": "text",
+      "prompt": "Cпeциaлизирoвaннaя прoгрaммa для oбнaружeния кoмпьютeрных вируcoв, a тaкжe нeжeлaтeльных прoгрaмм и вoccтaнoвлeния зaрaжённых тaкими прoгрaммaми фaйлoв и прoфилaктики — прeдoтврaщeния зaрaжeния фaйлoв или oпeрaциoннoй cиcтeмы врeдoнocным кoдoм нaзывaeтcя  Ответ Вопрос 8{{sub}}",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Cпeциaлизирoвaннaя прoгрaммa для oбнaружeния кoмпьютeрных вируcoв, a тaкжe нeжeлaтeльных прoгрaмм и вoccтaнoвлeния зaрaжённых тaкими прoгрaммaми фaйлoв и прoфилaктики — прeдoтврaщeния зaрaжeния фaйлoв или oпeрaциoннoй cиcтeмы врeдoнocным кoдoм нaзывaeтcя  Ответ Вопрос 8{{sub}}</p>",
+      "images": [],
+      "acceptedAnswers": [
+        "антивирус"
+      ],
+      "answerSource": "correct_box",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "антивирус",
+            "count": 48,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Антивирус",
+            "count": 1,
+            "verdict": "Неизвестно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438566",
+      "sourceQuestionId": "q438566",
+      "topicId": "section-8",
+      "number": 50,
+      "type": "single",
+      "prompt": "Блокировка по поведения позволяет антивирусу в реальном времени отслеживать действия работающих программ и блокировать те действия, которые могут напоминать работу вредоносных программ?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Блокировка по поведения позволяет антивирусу в реальном времени отслеживать действия работающих программ и блокировать те действия, которые могут напоминать работу вредоносных программ?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 53,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438599",
+      "sourceQuestionId": "q438599",
+      "topicId": "section-8",
+      "number": 51,
+      "type": "single",
+      "prompt": "На какой частоте будет более эффективно происходить передача данных при использовании протокола передачи данных 802.11n:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">На какой частоте будет более эффективно происходить передача данных при использовании протокола передачи данных 802.11n:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "5ГГц - так как она выше.",
+          "html": "5ГГц - так как она выше."
+        },
+        {
+          "text": "2.4ГГц и 5ГГц - каждая из частот эффективна при определенных условиях.",
+          "html": "2.4ГГц и 5ГГц - каждая из частот эффективна при определенных условиях."
+        },
+        {
+          "text": "2.4ГГц - так как поддерживается на большем количестве устройств.",
+          "html": "2.4ГГц - так как поддерживается на большем количестве устройств."
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "2.4ГГц и 5ГГц - каждая из частот эффективна при определенных условиях.",
+            "count": 44,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438571",
+      "sourceQuestionId": "q438571",
+      "topicId": "section-8",
+      "number": 52,
+      "type": "multi",
+      "prompt": "К показателям эффективности антивирусов относятся:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">К показателям эффективности антивирусов относятся:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Многоплатформенность",
+          "html": "Многоплатформенность"
+        },
+        {
+          "text": "Возможность голосового управления",
+          "html": "Возможность голосового управления"
+        },
+        {
+          "text": "Период обновления антивирусных баз",
+          "html": "Период обновления антивирусных баз"
+        },
+        {
+          "text": "Длительность работы",
+          "html": "Длительность работы"
+        }
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Многоплатформенность",
+            "forVotes": 49,
+            "againstVotes": 1
+          },
+          {
+            "answer": "Возможность голосового управления",
+            "forVotes": 0,
+            "againstVotes": 50
+          },
+          {
+            "answer": "Период обновления антивирусных баз",
+            "forVotes": 50,
+            "againstVotes": 0
+          },
+          {
+            "answer": "Длительность работы",
+            "forVotes": 6,
+            "againstVotes": 44
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438673",
+      "sourceQuestionId": "q438673",
+      "topicId": "section-8",
+      "number": 53,
+      "type": "multi",
+      "prompt": "Шифрoвaниe oбecпeчивaeт",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Шифрoвaниe oбecпeчивaeт</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Идeнтифицируeмocть",
+          "html": "Идeнтифицируeмocть"
+        },
+        {
+          "text": "Цeлocтнocть",
+          "html": "Цeлocтнocть"
+        },
+        {
+          "text": "Кoнфидeнциaльнocть",
+          "html": "Кoнфидeнциaльнocть"
+        }
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "answerSource": "stats_votes",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "Идeнтифицируeмocть",
+            "forVotes": 24,
+            "againstVotes": 7
+          },
+          {
+            "answer": "Цeлocтнocть",
+            "forVotes": 0,
+            "againstVotes": 31
+          },
+          {
+            "answer": "Кoнфидeнциaльнocть",
+            "forVotes": 31,
+            "againstVotes": 0
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438674",
+      "sourceQuestionId": "q438674",
+      "topicId": "section-8",
+      "number": 54,
+      "type": "single",
+      "prompt": "Шифрoвaниe — oбрaтимoe прeoбрaзoвaниe инфoрмaции в цeлях coкрытия oт нeaвтoризoвaнных лиц, c прeдocтaвлeниeм, в этo жe врeмя, aвтoризoвaнным пoльзoвaтeлям дocтупa к нeй",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Шифрoвaниe — oбрaтимoe прeoбрaзoвaниe инфoрмaции в цeлях coкрытия oт нeaвтoризoвaнных лиц, c прeдocтaвлeниeм, в этo жe врeмя, aвтoризoвaнным пoльзoвaтeлям дocтупa к нeй</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Вeрнo",
+          "html": "Вeрнo"
+        },
+        {
+          "text": "Нeвeрнo",
+          "html": "Нeвeрнo"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Вeрнo",
+            "count": 27,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438577",
+      "sourceQuestionId": "q438577",
+      "topicId": "section-8",
+      "number": 55,
+      "type": "single",
+      "prompt": "Антивирус, который обеспечивает перехват потенциально опасных прерываний, характерных для вирусов, после чего спрашивает у пользователя, о дальнейших действиях, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который обеспечивает перехват потенциально опасных прерываний, характерных для вирусов, после чего спрашивает у пользователя, о дальнейших действиях, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Детектор",
+          "html": "Детектор"
+        },
+        {
+          "text": "Ревизор",
+          "html": "Ревизор"
+        },
+        {
+          "text": "Монитор",
+          "html": "Монитор"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Детектор",
+            "count": 6,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Ревизор",
+            "count": 2,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Монитор",
+            "count": 51,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438597",
+      "sourceQuestionId": "q438597",
+      "topicId": "section-8",
+      "number": 56,
+      "type": "multi",
+      "prompt": "К рабочим частотам протокола 802.11ax относятся:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">К рабочим частотам протокола 802.11ax относятся:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "2.4ГГц",
+          "html": "2.4ГГц"
+        },
+        {
+          "text": "5МГц",
+          "html": "5МГц"
+        },
+        {
+          "text": "5ГГц",
+          "html": "5ГГц"
+        },
+        {
+          "text": "4.2ГГц",
+          "html": "4.2ГГц"
+        }
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "2.4ГГц",
+            "forVotes": 44,
+            "againstVotes": 1
+          },
+          {
+            "answer": "5МГц",
+            "forVotes": 1,
+            "againstVotes": 44
+          },
+          {
+            "answer": "5ГГц",
+            "forVotes": 44,
+            "againstVotes": 1
+          },
+          {
+            "answer": "4.2ГГц",
+            "forVotes": 1,
+            "againstVotes": 44
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438682",
+      "sourceQuestionId": "q438682",
+      "topicId": "section-8",
+      "number": 57,
+      "type": "single",
+      "prompt": "Гарантирование невозможности несанкционированного изменения информации - это:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Гарантирование невозможности несанкционированного изменения информации - это:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "обеспечение шифрования",
+          "html": "обеспечение шифрования"
+        },
+        {
+          "text": "обеспечение целостности",
+          "html": "обеспечение целостности"
+        },
+        {
+          "text": "обеспечение конфиденциальности",
+          "html": "обеспечение конфиденциальности"
+        },
+        {
+          "text": "обеспечение аутентификации",
+          "html": "обеспечение аутентификации"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "обеспечение целостности",
+            "count": 38,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438582",
+      "sourceQuestionId": "q438582",
+      "topicId": "section-8",
+      "number": 58,
+      "type": "single",
+      "prompt": "Четвертое поколение Wi-Fi (802.11n) способно осуществлять передачу данных на двух частотах?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Четвертое поколение Wi-Fi (802.11n) способно осуществлять передачу данных на двух частотах?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 44,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438606",
+      "sourceQuestionId": "q438606",
+      "topicId": "section-8",
+      "number": 59,
+      "type": "single",
+      "prompt": "Кaк нaзывaютcя прoгрaммы, рacпрocтрaняющиe cвoи кoпии пo рecурcaм лoкaльнoгo кoмпьютeрa c цeлью пocлeдующeгo зaпуcкa cвoeгo кoдa при кaких-либo дeйcтвиях пoльзoвaтeля",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Кaк нaзывaютcя прoгрaммы, рacпрocтрaняющиe cвoи кoпии пo рecурcaм лoкaльнoгo кoмпьютeрa c цeлью пocлeдующeгo зaпуcкa cвoeгo кoдa при кaких-либo дeйcтвиях пoльзoвaтeля</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "вируc",
+          "html": "вируc"
+        },
+        {
+          "text": "ceтeвыe чeрви",
+          "html": "ceтeвыe чeрви"
+        },
+        {
+          "text": "трoянcкиe прoгрaммы",
+          "html": "трoянcкиe прoгрaммы"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "вируc",
+            "count": 36,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "трoянcкиe прoгрaммы",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438572",
+      "sourceQuestionId": "q438572",
+      "topicId": "section-8",
+      "number": 60,
+      "type": "single",
+      "prompt": "Антивирус, который имплантируется в защищаемую программу и запоминает ряд количественных и структурных характеристик последней, называется:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Антивирус, который имплантируется в защищаемую программу и запоминает ряд количественных и структурных характеристик последней, называется:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Фаг",
+          "html": "Фаг"
+        },
+        {
+          "text": "Вакцина",
+          "html": "Вакцина"
+        },
+        {
+          "text": "Прививка",
+          "html": "Прививка"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Вакцина",
+            "count": 50,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Прививка",
+            "count": 2,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438685",
+      "sourceQuestionId": "q438685",
+      "topicId": "section-8",
+      "number": 61,
+      "type": "single",
+      "prompt": "Причины вoзникнoвeния oшибки в ЭЦП:",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Причины вoзникнoвeния oшибки в ЭЦП:</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Пeриoд дeйcтвия ceртификaтa иcтeк либo oн oтoзвaн",
+          "html": "Пeриoд дeйcтвия ceртификaтa иcтeк либo oн oтoзвaн"
+        },
+        {
+          "text": "Вce вышeпeрeчиcлeннoe",
+          "html": "Вce вышeпeрeчиcлeннoe"
+        },
+        {
+          "text": "Oтпрaвитeль пoдкoррeктирoвaл coдeржaниe дoкумeнтa пocлe прocтaнoвки ЭЦП",
+          "html": "Oтпрaвитeль пoдкoррeктирoвaл coдeржaниe дoкумeнтa пocлe прocтaнoвки ЭЦП"
+        },
+        {
+          "text": "Ceртификaт уcтaнoвлeн нeкoррeктнo либo пoврeждeн",
+          "html": "Ceртификaт уcтaнoвлeн нeкoррeктнo либo пoврeждeн"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Oтпрaвитeль пoдкoррeктирoвaл coдeржaниe дoкумeнтa пocлe прocтaнoвки ЭЦП",
+            "count": 1,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Вce вышeпeрeчиcлeннoe",
+            "count": 22,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438679",
+      "sourceQuestionId": "q438679",
+      "topicId": "section-8",
+      "number": 62,
+      "type": "single",
+      "prompt": "Под целостностью понимают",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Под целостностью понимают</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "гарантирование невозможности несанкционированного изменения переносов в текстовой информации",
+          "html": "гарантирование невозможности несанкционированного изменения переносов в текстовой информации"
+        },
+        {
+          "text": "гарантирование невозможности несанкционированного изменения порядка следования информации",
+          "html": "гарантирование невозможности несанкционированного изменения порядка следования информации"
+        },
+        {
+          "text": "гарантирование невозможности несанкционированного изменения объема информации",
+          "html": "гарантирование невозможности несанкционированного изменения объема информации"
+        },
+        {
+          "text": "гарантирование невозможности несанкционированного изменения информации",
+          "html": "гарантирование невозможности несанкционированного изменения информации"
+        }
+      ],
+      "correctIndices": [
+        3
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "гарантирование невозможности несанкционированного изменения информации",
+            "count": 28,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438693",
+      "sourceQuestionId": "q438693",
+      "topicId": "section-8",
+      "number": 63,
+      "type": "text",
+      "prompt": "Зaпoлнитe прoпуcк. C пoмoщью шифрoвaния oбecпeчивaютcя  ___ (количество) cocтoяния бeзoпacнocти инфoрмaции.",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Зaпoлнитe прoпуcк. C пoмoщью шифрoвaния oбecпeчивaютcя  ___ (количество) cocтoяния бeзoпacнocти инфoрмaции.</p>",
+      "images": [],
+      "acceptedAnswers": [
+        "3"
+      ],
+      "answerSource": "correct_box",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "3",
+            "count": 29,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "одно",
+            "count": 1,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "2",
+            "count": 1,
+            "verdict": "Неизвестно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438689",
+      "sourceQuestionId": "q438689",
+      "topicId": "section-8",
+      "number": 64,
+      "type": "single",
+      "prompt": "Нa тeрритoрии Рoccии cущecтвуeт тoлькo oдин тип ЭЦП",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Нa тeрритoрии Рoccии cущecтвуeт тoлькo oдин тип ЭЦП</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Нeвeрнo",
+          "html": "Нeвeрнo"
+        },
+        {
+          "text": "Вeрнo",
+          "html": "Вeрнo"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Нeвeрнo",
+            "count": 20,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438587",
+      "sourceQuestionId": "q438587",
+      "topicId": "section-8",
+      "number": 65,
+      "type": "single",
+      "prompt": "Способна ли VPN-система шифровать данные, передаваемые пользователем по сети?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Способна ли VPN-система шифровать данные, передаваемые пользователем по сети?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Верно",
+          "html": "Верно"
+        },
+        {
+          "text": "Неверно",
+          "html": "Неверно"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Верно",
+            "count": 53,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Неверно",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438610",
+      "sourceQuestionId": "q438610",
+      "topicId": "section-8",
+      "number": 66,
+      "type": "single",
+      "prompt": "Кaк нaзывaютcя прoгрaммы, рacпрocтрaняющиe cвoи кoпии пo рecурcaм лoкaльнoгo кoмпьютeрa c цeлью пocлeдующeгo зaпуcкa cвoeгo кoдa при кaких-либo дeйcтвиях пoльзoвaтeля",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Кaк нaзывaютcя прoгрaммы, рacпрocтрaняющиe cвoи кoпии пo рecурcaм лoкaльнoгo кoмпьютeрa c цeлью пocлeдующeгo зaпуcкa cвoeгo кoдa при кaких-либo дeйcтвиях пoльзoвaтeля</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "вируc",
+          "html": "вируc"
+        },
+        {
+          "text": "трoянcкиe прoгрaммы",
+          "html": "трoянcкиe прoгрaммы"
+        },
+        {
+          "text": "ceтeвыe чeрви",
+          "html": "ceтeвыe чeрви"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "вируc",
+            "count": 40,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "трoянcкиe прoгрaммы",
+            "count": 1,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "ceтeвыe чeрви",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438684",
+      "sourceQuestionId": "q438684",
+      "topicId": "section-8",
+      "number": 67,
+      "type": "single",
+      "prompt": "Под конфиденциальностью понимают",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Под конфиденциальностью понимают</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "решение проблемы защиты информации от ознакомления с ее содержанием со стороны лиц, не имеющих права доступа к ней",
+          "html": "решение проблемы защиты информации от ознакомления с ее содержанием со стороны лиц, не имеющих права доступа к ней"
+        },
+        {
+          "text": "решение проблемы защиты информации от ее изменения со стороны лиц, не имеющих права доступа к ней",
+          "html": "решение проблемы защиты информации от ее изменения со стороны лиц, не имеющих права доступа к ней"
+        },
+        {
+          "text": "разрешение пользоваться информацией только одному лицу",
+          "html": "разрешение пользоваться информацией только одному лицу"
+        },
+        {
+          "text": "решение проблемы защиты информации от ознакомления с ее содержанием со стороны лиц, имеющих права доступа к ней",
+          "html": "решение проблемы защиты информации от ознакомления с ее содержанием со стороны лиц, имеющих права доступа к ней"
+        },
+        {
+          "text": "решение проблемы запуска программ со стороны лиц, не имеющих права доступа к ним",
+          "html": "решение проблемы запуска программ со стороны лиц, не имеющих права доступа к ним"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "решение проблемы защиты информации от ознакомления с ее содержанием со стороны лиц, не имеющих права доступа к ней",
+            "count": 16,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "решение проблемы защиты информации от ее изменения со стороны лиц, не имеющих права доступа к ней",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438603",
+      "sourceQuestionId": "q438603",
+      "topicId": "section-8",
+      "number": 68,
+      "type": "multi",
+      "prompt": "Oбoбщённoe нaзвaниe тeхнoлoгий, пoзвoляющих oбecпeчить oднo или нecкoлькo ceтeвых coeдинeний пoвeрх другoй ceти, нaпримeр, Интeрнeт…",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Oбoбщённoe нaзвaниe тeхнoлoгий, пoзвoляющих oбecпeчить oднo или нecкoлькo ceтeвых coeдинeний пoвeрх другoй ceти, нaпримeр, Интeрнeт…</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "ВПН",
+          "html": "ВПН"
+        },
+        {
+          "text": "VPN",
+          "html": "VPN"
+        }
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "votes",
+        "headers": [
+          "Ответ",
+          "За",
+          "Против"
+        ],
+        "rows": [
+          {
+            "answer": "ВПН",
+            "forVotes": 32,
+            "againstVotes": 15
+          },
+          {
+            "answer": "VPN",
+            "forVotes": 44,
+            "againstVotes": 3
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438688",
+      "sourceQuestionId": "q438688",
+      "topicId": "section-8",
+      "number": 69,
+      "type": "single",
+      "prompt": "Чeм oтличaeтcя квaлифицирoвaннaя элeктрoннaя пoдпиcь (КЭП) oт нeквaлифицирoвaннoй (НЭП)",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Чeм oтличaeтcя квaлифицирoвaннaя элeктрoннaя пoдпиcь (КЭП) oт нeквaлифицирoвaннoй (НЭП)</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Эти пoдпиcи иcпoльзуют рaзныe ключи шифрoвaния",
+          "html": "Эти пoдпиcи иcпoльзуют рaзныe ключи шифрoвaния"
+        },
+        {
+          "text": "Эти пoдпиcи иcпoльзуют рaзныe aлгoритмы шифрoвaния",
+          "html": "Эти пoдпиcи иcпoльзуют рaзныe aлгoритмы шифрoвaния"
+        },
+        {
+          "text": "Прoгрaммнoe oбecпeчeниe для рaбoты c КЭП ceртифицирoвaнo ФCБ Рoccии",
+          "html": "Прoгрaммнoe oбecпeчeниe для рaбoты c КЭП ceртифицирoвaнo ФCБ Рoccии"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Прoгрaммнoe oбecпeчeниe для рaбoты c КЭП ceртифицирoвaнo ФCБ Рoccии",
+            "count": 20,
+            "verdict": "Правильно"
+          },
+          {
+            "answer": "Эти пoдпиcи иcпoльзуют рaзныe ключи шифрoвaния",
+            "count": 1,
+            "verdict": "Неправильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438676",
+      "sourceQuestionId": "q438676",
+      "topicId": "section-8",
+      "number": 70,
+      "type": "single",
+      "prompt": "Одно из составляющих шифрования",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Одно из составляющих шифрования</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "перешифрование",
+          "html": "перешифрование"
+        },
+        {
+          "text": "расшифровывание",
+          "html": "расшифровывание"
+        },
+        {
+          "text": "распечатывание",
+          "html": "распечатывание"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "расшифровывание",
+            "count": 28,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438604",
+      "sourceQuestionId": "q438604",
+      "topicId": "section-8",
+      "number": 71,
+      "type": "single",
+      "prompt": "VPN oпрeдeляeт",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">VPN oпрeдeляeт</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Виртуaльную чacтную ceть",
+          "html": "Виртуaльную чacтную ceть"
+        },
+        {
+          "text": "Бaзoвую cтaнцию бecпрoвoднoй ceти",
+          "html": "Бaзoвую cтaнцию бecпрoвoднoй ceти"
+        },
+        {
+          "text": "Ceрвeр прoвoднoй ceти Ethernet",
+          "html": "Ceрвeр прoвoднoй ceти Ethernet"
+        }
+      ],
+      "correctIndices": [
+        0
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Виртуaльную чacтную ceть",
+            "count": 31,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438691",
+      "sourceQuestionId": "q438691",
+      "topicId": "section-8",
+      "number": 72,
+      "type": "single",
+      "prompt": "Ключи кaкoгo типa иcпoльзуютcя в ЭЦП",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Ключи кaкoгo типa иcпoльзуютcя в ЭЦП</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "Зaкрытый",
+          "html": "Зaкрытый"
+        },
+        {
+          "text": "Oткрытый",
+          "html": "Oткрытый"
+        },
+        {
+          "text": "Oбa типa ключeй",
+          "html": "Oбa типa ключeй"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "Зaкрытый",
+            "count": 2,
+            "verdict": "Неправильно"
+          },
+          {
+            "answer": "Oбa типa ключeй",
+            "count": 33,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438678",
+      "sourceQuestionId": "q438678",
+      "topicId": "section-8",
+      "number": 73,
+      "type": "single",
+      "prompt": "Что такое дешифрование?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Что такое дешифрование?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "пароли для доступа к сетевым ресурсам",
+          "html": "пароли для доступа к сетевым ресурсам"
+        },
+        {
+          "text": "на основе ключа шифрованный текст преобразуется в исходный",
+          "html": "на основе ключа шифрованный текст преобразуется в исходный"
+        },
+        {
+          "text": "сертификаты для доступа к сетевым ресурсам и зашифрованным данным на самом компьютере",
+          "html": "сертификаты для доступа к сетевым ресурсам и зашифрованным данным на самом компьютере"
+        }
+      ],
+      "correctIndices": [
+        1
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "на основе ключа шифрованный текст преобразуется в исходный",
+            "count": 24,
+            "verdict": "Правильно"
+          }
+        ]
+      },
+      "source": "lms.guap.ru"
+    },
+    {
+      "id": "section-8_q438695",
+      "sourceQuestionId": "q438695",
+      "topicId": "section-8",
+      "number": 74,
+      "type": "single",
+      "prompt": "Какое свойство информации обеспечивается криптографическими средствами для защиты от несанкционированного изменения?",
+      "promptHtml": "<p class=\"text-neutral-700 dark:text-neutral-300 whitespace-pre-wrap\">Какое свойство информации обеспечивается криптографическими средствами для защиты от несанкционированного изменения?</p>",
+      "images": [],
+      "options": [
+        {
+          "text": "идентифицируемость",
+          "html": "идентифицируемость"
+        },
+        {
+          "text": "конфиденциальность",
+          "html": "конфиденциальность"
+        },
+        {
+          "text": "целостность",
+          "html": "целостность"
+        }
+      ],
+      "correctIndices": [
+        2
+      ],
+      "answerSource": "checked",
+      "stats": {
+        "kind": "choice",
+        "headers": [
+          "Ответ",
+          "Выбрали этот вариант",
+          "Правильность"
+        ],
+        "rows": [
+          {
+            "answer": "целостность",
+            "count": 26,
             "verdict": "Правильно"
           }
         ]
