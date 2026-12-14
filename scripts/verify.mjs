@@ -27,11 +27,15 @@ function test(name, fn) {
 
 const dataset = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'questions.json'), 'utf8'));
 
-test('Извлечены все 378 вопросов из 7 разделов без потерь', () => {
-  assert.strictEqual(dataset.totalTopics, 8);
-  assert.strictEqual(dataset.totalQuestions, 452);
-  assert.strictEqual(dataset.topics.length, 8);
-  assert.strictEqual(dataset.questions.length, 452);
+test('Извлечены все 592 вопроса из 9 разделов без потерь', () => {
+  assert.strictEqual(dataset.totalTopics, 9);
+  assert.strictEqual(dataset.totalQuestions, 592);
+  assert.strictEqual(dataset.topics.length, 9);
+  assert.strictEqual(dataset.questions.length, 592);
+  assert.deepStrictEqual(
+    dataset.topics.map((topic) => topic.actualCount),
+    [51, 40, 71, 76, 55, 40, 45, 74, 140]
+  );
   for (const t of dataset.topics) {
     assert.strictEqual(t.actualCount, t.statedCount, `Несовпадение в теме ${t.title}`);
   }
@@ -59,24 +63,33 @@ test('Корректно восстановлены формулы Excel с $ и
   assert.ok(q2.prompt.includes('$A$6:C13'));
 });
 
-test('Вопросы без checked="" корректно определены по За/Против (q438450, q438913, q438921)', () => {
+test('Обновлены правильные ответы по актуальной выгрузке (q438450, q438913, q438921, q438673)', () => {
   const q450 = dataset.questions.find((q) => q.sourceQuestionId === 'q438450');
-  assert.deepStrictEqual(q450.correctIndices, [2, 3, 4, 5, 7]);
-  assert.strictEqual(q450.answerSource, 'stats_votes');
+  assert.deepStrictEqual(q450.correctIndices, [0, 2, 4, 5, 7]);
+  assert.strictEqual(q450.answerSource, 'checked');
 
   const q913 = dataset.questions.find((q) => q.sourceQuestionId === 'q438913');
-  assert.deepStrictEqual(q913.correctIndices, [1, 3]);
+  assert.deepStrictEqual(q913.correctIndices, [1, 2, 3]);
 
   const q921 = dataset.questions.find((q) => q.sourceQuestionId === 'q438921');
-  assert.deepStrictEqual(q921.correctIndices, [0, 1, 2]);
+  assert.deepStrictEqual(q921.correctIndices, [0, 1, 2, 4]);
+
+  const q673 = dataset.questions.find((q) => q.sourceQuestionId === 'q438673');
+  assert.deepStrictEqual(q673.correctIndices, [0, 1, 2]);
 });
 
-test('Вопросы с 2 правильными радио-ответами принимают любой из них (q438643, q438486)', () => {
+test('Вопросы с несколькими правильными радио-ответами принимают каждый из них', () => {
   const q643 = dataset.questions.find((q) => q.sourceQuestionId === 'q438643');
   assert.deepStrictEqual(q643.correctIndices, [1, 3]);
   assert.strictEqual(gradeAnswer(q643, 1).isCorrect, true);
   assert.strictEqual(gradeAnswer(q643, 3).isCorrect, true);
   assert.strictEqual(gradeAnswer(q643, 0).isCorrect, false);
+
+  const q493 = dataset.questions.find((q) => q.sourceQuestionId === 'q438493');
+  assert.deepStrictEqual(q493.correctIndices, [1, 2]);
+  assert.strictEqual(gradeAnswer(q493, 1).isCorrect, true);
+  assert.strictEqual(gradeAnswer(q493, 2).isCorrect, true);
+  assert.strictEqual(gradeAnswer(q493, 0).isCorrect, false);
 });
 
 test('Проверка сопоставления, дистракторов и перемешивания', () => {
@@ -95,6 +108,13 @@ test('Проверка текстовых вопросов (регистр, пр
   assert.strictEqual(gradeAnswer(q557, '  ЖЕСТКОМ   ДИСКЕ ').isCorrect, true);
   assert.strictEqual(gradeAnswer(q557, 'жёстком диске').isCorrect, true);
   assert.strictEqual(gradeAnswer(q557, 'флешке').isCorrect, false);
+
+  const q578 = dataset.questions.find((q) => q.sourceQuestionId === 'q438578');
+  assert.strictEqual(gradeAnswer(q578, 'антивирусом').isCorrect, true);
+  const q693 = dataset.questions.find((q) => q.sourceQuestionId === 'q438693');
+  assert.strictEqual(gradeAnswer(q693, 'три').isCorrect, true);
+  const q558 = dataset.questions.find((q) => q.sourceQuestionId === 'q438558');
+  assert.deepStrictEqual(q558.acceptedAnswers, ['антивирусами']);
 });
 
 test('Проверка перемешивания вариантов в сессии и сохранения правильности', () => {
@@ -216,7 +236,7 @@ async function testServerHandler() {
 
   const r2 = await invoke('/src/data/questions.json');
   assert.strictEqual(r2.status, 200);
-  assert.strictEqual(JSON.parse(r2.data).totalQuestions, 378);
+  assert.strictEqual(JSON.parse(r2.data).totalQuestions, 592);
 
   const r3 = await invoke('/src/js/app.js');
   assert.strictEqual(r3.status, 200);

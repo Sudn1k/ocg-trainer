@@ -11,6 +11,19 @@ function cleanWhitespace(str) {
   return (str || '').replace(/\u00A0/g, ' ').trim();
 }
 
+function uniqueAnswers(answers) {
+  const seen = new Set();
+  return answers.filter((answer) => {
+    const key = cleanWhitespace(answer)
+      .replace(/\s+/g, ' ')
+      .replace(/[ёЁ]/g, 'е')
+      .toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 function escapeHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
@@ -372,7 +385,7 @@ function parseQuestionCard(card, index, topicId, resolveImageSrc) {
       prompt: promptText,
       promptHtml,
       images,
-      acceptedAnswers,
+      acceptedAnswers: uniqueAnswers(acceptedAnswers),
       answerSource: 'correct_box',
       stats,
       source: sourceText,
